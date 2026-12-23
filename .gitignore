@@ -1,0 +1,11 @@
+# Archivos que se generan al construir
+build/
+dist/
+*.app
+*.dmg
+
+# La fuente del logotipo no se publica (tiene licencia propia)
+Fuente/fuentes/*
+!Fuente/fuentes/LEEME.txt
+
+.DS_Store
